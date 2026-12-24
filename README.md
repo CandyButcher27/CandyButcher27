@@ -1,6 +1,15 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=332M+legal+LLM%2C+pretrained+from+scratch;Quant+papers+in%2C+backtested+code+out;Deterministic+PDF+chunking+for+RAG;Memory+and+tools+for+coding+agents;CS+%2B+Physics+%40+BITS+Pilani" alt="Language models, retrieval, and tools for coding agents" />
+</p>
+
 # Aryaman Srivastava
 
 I work on language models and the systems around them: pretraining, retrieval, evaluation, and tools for coding agents. CS + Physics at BITS Pilani, Hyderabad.
+
+<p align="center">
+  <img src="https://github-readme-stats-theta-khaki-13.vercel.app/api?username=CandyButcher27&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats and rank" height="165" />
+  <img src="https://github-readme-stats-theta-khaki-13.vercel.app/api/top-langs/?username=CandyButcher27&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most used languages" height="165" />
+</p>
 
 ## Projects
 
@@ -16,10 +25,6 @@ I work on language models and the systems around them: pretraining, retrieval, e
 
 **[Neurax-CoFounders](https://github.com/CandyButcher27/Neurax-CoFounders)**: splits a product spec into tasks, matches them to people using their resumes, and runs each with its own agent. First place, Neurax Hackathon.
 
-## Experience
-
-**SFI Data**, Amsterdam (intern): built an [LLM pipeline](https://github.com/CandyButcher27/SFI-Data-Project) that turns 50–200 page corporate finance PDFs into structured Excel for analysts.
-
 ## For fun
 
 [kindle-breakin](https://github.com/CandyButcher27/kindle-breakin): a jailbroken Kindle as an e-ink dashboard for AI usage · [hinge-automation](https://github.com/CandyButcher27/hinge-automation): what it sounds like
@@ -27,3 +32,10 @@ I work on language models and the systems around them: pretraining, retrieval, e
 ## Stack
 
 Python, PyTorch, Hugging Face Transformers, FAISS, FastAPI, Pydantic, MCP
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CandyButcher27/CandyButcher27/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/CandyButcher27/CandyButcher27/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
