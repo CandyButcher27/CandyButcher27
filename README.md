@@ -1,46 +1,29 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Backend+AI+%C2%B7+Document+Intelligence;Hybrid+rule%2BML+architectures;Multi-agent+systems;CS+%2B+Physics+%40+BITS+Pilani" alt="Typing SVG" />
-</p>
-
 # Aryaman Srivastava
 
-I build backend-heavy AI systems which include document intelligence pipelines, multi-agent orchestrators, hybrid rule+model architectures. My focus is on the engineering layer: explainable outputs, structured schemas, and pipelines where every decision is traceable.
-
-Interned at **SFI Data** (Amsterdam). Won **Neurax Hackathon** —  1st place.
-
----
+I work on language models and the systems around them: pretraining, retrieval, evaluation, and tools for coding agents. CS + Physics at BITS Pilani, Hyderabad.
 
 ## Projects
 
-**[DocStruct](https://github.com/CandyButcher27/DocStruct)** — Hybrid PDF layout analysis pipeline. Geometry proposals and DocLayNet DETR detections generated independently, fused via IoU, classified with per-source confidence breakdowns. mAP@0.50 **0.844** on DocLayNet v1.2. Full evaluation harness + pytest suite.
+**[legal-slm](https://github.com/CandyButcher27/legal-slm)**: a 332M-parameter language model for Indian law, pretrained from scratch on 12 billion tokens. Built as part of a team. The repo covers the whole pipeline: corpus, deduplication, decontamination, tokenizer, training and evaluation. On held-out Indian legal text it scores 30.9% better in bits per byte than the best of five comparison models, including Qwen2.5-0.5B. On general web text it scores worst of the six.
 
-**[Neurax-CoFounders](https://github.com/CandyButcher27/Neurax-CoFounders)** 🥇 — Multi-agent workforce orchestrator. Reads employee resumes, decomposes a PRD into atomic tasks, skill-matches them, and executes via spawned CrewAI subagents. Handles skill gaps by emitting structured hiring alerts.  1st place.
+**[PapertoCode](https://github.com/CandyButcher27/PapertoCode)**: reads a quantitative finance paper from arXiv, writes code for one of its strategies, backtests it, and compares the result with the paper's reported numbers. The harness computes the metrics, not the LLM, and checks for look-ahead. Early results: 6 strategies from 2 papers, with every reported metric within 20% on 3 of the 5 that passed.
 
-**[SFI-Data-Project](https://github.com/CandyButcher27/SFI-Data-Project)** — Production pipeline built at SFI Data. Dual-track LLM extraction from 50–200 page corporate sustainability PDFs: vector retrieval for narrative fields, full-context pass for tables. Output: structured Excel for financial analysts.
+**[DocStruct](https://github.com/CandyButcher27/DocStruct)**: local, deterministic PDF chunking for RAG, with no LLM or model calls. It detects page layout first, then chunks along section, table and figure boundaries. Benchmarked against 8 other chunkers on 3,558 OHR-Bench questions: first when relevance is judged by text span, second by region, sixth by page.
 
----
+**[mimi](https://github.com/CandyButcher27/mimi)**: project memory for coding agents. It stores only what the code can't tell them, such as past bugs, decisions and rejected options, as markdown in your repo. No server, database or dependencies.
 
-## Side Projects
+**[candy-skills](https://github.com/CandyButcher27/candy-skills)**: my Claude Code plugin marketplace. It ships mimi, plus vera (tries to break a change before you push it), [scrappy](https://github.com/CandyButcher27/scrappy) (web scraping that checks its own results) and [pixi](https://github.com/CandyButcher27/pixi) (frontends built from measured design references).
 
-[ClearPath](https://github.com/CandyButcher27/ClearPath) · [SeizureSense](https://github.com/CandyButcher27/SeizureSense) · [clinical\_health](https://github.com/CandyButcher27/clinical_health)
+**[Neurax-CoFounders](https://github.com/CandyButcher27/Neurax-CoFounders)**: splits a product spec into tasks, matches them to people using their resumes, and runs each with its own agent. First place, Neurax Hackathon.
 
----
+## Experience
+
+**SFI Data**, Amsterdam (intern): built an [LLM pipeline](https://github.com/CandyButcher27/SFI-Data-Project) that turns 50–200 page corporate finance PDFs into structured Excel for analysts.
+
+## For fun
+
+[kindle-breakin](https://github.com/CandyButcher27/kindle-breakin): a jailbroken Kindle as an e-ink dashboard for AI usage · [hinge-automation](https://github.com/CandyButcher27/hinge-automation): what it sounds like
 
 ## Stack
 
-`Python` `FastAPI` `Flask` `PyMuPDF` `HuggingFace Transformers` `CrewAI` `Pydantic` `SQLAlchemy` `React` `hls4ml`
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats-theta-khaki-13.vercel.app/api?username=CandyButcher27&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats-theta-khaki-13.vercel.app/api/top-langs/?username=CandyButcher27&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="165" />
-</p>
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CandyButcher27/CandyButcher27/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CandyButcher27/CandyButcher27/output/github-contribution-grid-snake.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/CandyButcher27/CandyButcher27/output/github-contribution-grid-snake.svg">
-</picture>
+Python, PyTorch, Hugging Face Transformers, FAISS, FastAPI, Pydantic, MCP
