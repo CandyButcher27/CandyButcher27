@@ -35,7 +35,7 @@ I work on language models and the systems around them: pretraining, retrieval, e
 
 [hinge-automation](https://github.com/CandyButcher27/hinge-automation): what it sounds like
 
-[gpt-automation](https://github.com/CandyButcher27/gpt-automation): ask ChatGPT from the terminal or Claude Code, through your own signed-in Chrome, no API key
+[ask-gpt](https://github.com/CandyButcher27/ask-gpt): ask ChatGPT from the terminal or Claude Code, through your own signed-in Chrome, no API key
 
 ## Stack
 
