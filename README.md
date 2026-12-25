@@ -25,6 +25,10 @@ I work on language models and the systems around them: pretraining, retrieval, e
 
 **[Neurax-CoFounders](https://github.com/CandyButcher27/Neurax-CoFounders)**: splits a product spec into tasks, matches them to people using their resumes, and runs each with its own agent. First place, Neurax Hackathon.
 
+## Open source
+
+**[steipete/oracle](https://github.com/steipete/oracle/pull/700)**: stopped browser runs from hanging when the ChatGPT tab freezes. A watchdog now ends the wait, so the session can be picked up again. Merged.
+
 ## For fun
 
 [kindle-breakin](https://github.com/CandyButcher27/kindle-breakin): a jailbroken Kindle as an e-ink dashboard for AI usage · [hinge-automation](https://github.com/CandyButcher27/hinge-automation): what it sounds like
