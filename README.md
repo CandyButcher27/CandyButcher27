@@ -23,8 +23,6 @@ I work on language models and the systems around them: pretraining, retrieval, e
 
 **[candy-skills](https://github.com/CandyButcher27/candy-skills)**: my Claude Code plugin marketplace. It ships mimi, plus vera (tries to break a change before you push it), [scrappy](https://github.com/CandyButcher27/scrappy) (web scraping that checks its own results) and [pixi](https://github.com/CandyButcher27/pixi) (frontends built from measured design references).
 
-**[gpt-automation](https://github.com/CandyButcher27/gpt-automation)**: ask ChatGPT from the terminal, Claude Code or any MCP client, through your own signed-in Chrome. No API key. Handles follow-ups, file uploads and parallel runs, and recovers when a tab freezes.
-
 **[Neurax-CoFounders](https://github.com/CandyButcher27/Neurax-CoFounders)**: splits a product spec into tasks, matches them to people using their resumes, and runs each with its own agent. First place, Neurax Hackathon.
 
 ## Open source
@@ -36,6 +34,8 @@ I work on language models and the systems around them: pretraining, retrieval, e
 [kindle-breakin](https://github.com/CandyButcher27/kindle-breakin): a jailbroken Kindle as an e-ink dashboard for AI usage
 
 [hinge-automation](https://github.com/CandyButcher27/hinge-automation): what it sounds like
+
+[gpt-automation](https://github.com/CandyButcher27/gpt-automation): ask ChatGPT from the terminal or Claude Code, through your own signed-in Chrome, no API key
 
 ## Stack
 
