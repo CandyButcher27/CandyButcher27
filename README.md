@@ -31,7 +31,9 @@ I work on language models and the systems around them: pretraining, retrieval, e
 
 ## For fun
 
-[kindle-breakin](https://github.com/CandyButcher27/kindle-breakin): a jailbroken Kindle as an e-ink dashboard for AI usage · [hinge-automation](https://github.com/CandyButcher27/hinge-automation): what it sounds like
+[kindle-breakin](https://github.com/CandyButcher27/kindle-breakin): a jailbroken Kindle as an e-ink dashboard for AI usage
+
+[hinge-automation](https://github.com/CandyButcher27/hinge-automation): what it sounds like
 
 ## Stack
 
